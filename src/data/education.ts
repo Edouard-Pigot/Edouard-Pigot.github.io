@@ -40,5 +40,13 @@ export const education: Education[] = [
     diplomaYear: 2021,
     description: "education.details.master.description",
     tasks: "education.details.master.tasks"
+  },
+  {
+    diplomaName: "education.details.42.name",
+    schoolName: "education.details.42.school",
+    location: "Paris",
+    diplomaYear: 2026,
+    description: "education.details.42.description",
+    tasks: "education.details.42.tasks"
   }
 ];

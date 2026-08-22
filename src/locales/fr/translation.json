@@ -168,6 +168,12 @@
         "school": "Faculté des Sciences Marseille Luminy",
         "description": "Parcours Géométrie et Informatique Graphique",
         "tasks": "Rendu Temps Réel : Pipeline graphique, Shaders (GLSL) et API graphiques (OpenGL/Vulkan).\\Animation 3D : Systèmes de particules, cinématique directe/inverse et moteurs de jeu.\\Modélisation Géométrique : Courbes de Bézier, Splines et surfaces de subdivision.\\Traitement de Maillages : Topologie, lissage, compression et reconstruction de surfaces 3D.\\Géométrie Algorithmique : Triangulations de Delaunay, diagrammes de Voronoi et structures de données spatiales.\\Traitement Numérique d'Images : Filtrage, segmentation et analyse fréquentielle.\\Vision par Ordinateur : Reconnaissance de formes.\\Apprentissage Automatique (Machine Learning) : Introduction aux réseaux de neurones appliqués à l'image."
+      },
+      "42": {
+        "name": "Piscine 42",
+        "school": "42 Paris",
+        "description": "Parcours intensif de 4 semaines en immersion totale dans le langage C et les concepts fondamentaux de la programmation. Le programme met l'accent sur la résolution de problèmes, la collaboration et l'apprentissage par projets, avec un environnement d'apprentissage basé sur la pratique et l'expérimentation.",
+        "tasks": "Apprentissage du langage C : Syntaxe, structures de contrôle, fonctions et gestion de la mémoire.\\Développement de projets pratiques : Création de programmes variés pour renforcer les compétences en programmation.\\Résolution de problèmes : Défis quotidiens pour améliorer la logique et l'algorithmique.\\Collaboration et travail en équipe : Partage de connaissances et assistance entre pairs.\\Apprentissage autonome : Recherche et auto-formation sur des sujets avancés en programmation.\\Gestion de projet : Planification, organisation et exécution de projets dans un environnement collaboratif."
       }
     }
   },

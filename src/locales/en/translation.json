@@ -168,6 +168,12 @@
         "school": "Marseille Luminy Faculty of Science",
         "description": "Geometry and Computer Graphics Track",
         "tasks": "Real-Time Rendering: Graphics Pipeline, Shaders (GLSL), and Graphics APIs (OpenGL/Vulkan).\\3D Animation: Particle Systems, Forward/Inverse Kinematics, and Game Engines.\\Geometric Modeling: Bézier Curves, Splines, and Subdivision Surfaces.\\Mesh Processing: Topology, Smoothing, Compression, and 3D Surface Reconstruction.\\Computational Geometry: Delaunay Triangulations, Voronoi Diagrams, and Spatial Data Structures.\\Digital Image Processing: Filtering, Segmentation, and Frequency Analysis.\\Computer Vision: Pattern Recognition, Image Registration, and Camera Calibration.\\Machine Learning: Introduction to Neural Networks Applied to Images."
+      },
+      "42": {
+        "name": "42 Piscine",
+        "school": "42 Paris",
+        "description": "Intensive 4-week program immersing students in the C language and fundamental programming concepts. The program emphasizes problem-solving, collaboration, and project-based learning in a hands-on environment.",
+        "tasks": "Learning the C language: Syntax, control structures, functions, and memory management.\\Developing practical projects: Creating various programs to strengthen programming skills.\\Solving problems: Daily challenges to improve logic and algorithmic thinking.\\Collaboration and teamwork: Sharing knowledge and assisting peers.\\Self-directed learning: Researching and independently studying advanced programming topics.\\Project management: Planning, organizing, and executing projects in a collaborative environment."
       }
     }
   },
