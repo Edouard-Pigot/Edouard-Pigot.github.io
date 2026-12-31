@@ -49,6 +49,8 @@ export default function ContactSection() {
 
     if (!form.current) return;
 
+    if (formData.name.trim() === '' || formData.message.trim() === '') return;
+
     setStatus("contact.sending");
 
     emailjs.sendForm(
@@ -98,31 +100,12 @@ export default function ContactSection() {
           <textarea name="message" id="message" autoComplete="off" value={formData.message} onChange={handleChange} placeholder={t("contact.messageExample")} required />
         </div>
 
-        <Button type="submit" ref={submitButton} disabled={formData.name === '' || !isValidEmail(formData.email) || formData.message === ''}>
+        <Button type="submit" ref={submitButton} disabled={formData.name.trim() === '' || !isValidEmail(formData.email.trim()) || formData.message.trim() === '' || status === 'contact.sending'}>
           <p>{t("contact.send")}</p>
         </Button>
         
-        {status && <p className={styles.status}>{t(status)}</p>}
+        {status && <p className={`${styles.status} ${status === 'contact.fail' ? styles.failed : ''}`} role="status" aria-live="polite">{t(status)}</p>}
       </form>
-
-      <div className={styles.links}>
-        <Button>
-          <a href={t("contact.resume_link")} download={t("contact.resume_name")} target="_blank" rel="noopener noreferrer">
-            <p>{t("contact.resume")}</p>
-            <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="24px">
-              <path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/>
-            </svg>
-          </a>
-        </Button>
-        <Button>
-          <a href='https://www.linkedin.com/in/edouard-pigot/' target="_blank" rel="noopener noreferrer">
-            <p>LinkedIn</p>
-            <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="24px">
-              <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z"/>
-            </svg>
-          </a>
-        </Button>
-      </div>
     </div>
   );
 }
