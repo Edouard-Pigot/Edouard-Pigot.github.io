@@ -33,6 +33,7 @@ function NavBar() {
   const activeItem = navItems.find(item => item.id === activeTab)?.label || '';
 
   const handleNavClick = (id: string) => {
+    setIsMenuOpened(false);
     scrollContext?.scrollToSection(id);
   };
 
@@ -206,7 +207,10 @@ function NavBar() {
         <Button 
           id={styles["mobile-burger"]} 
           onClick={() => setIsMenuOpened(!isMenuOpened)}
-          ref={burgerRef} 
+          ref={burgerRef}
+          aria-label={isMenuOpened ? t('navigation.close_menu') : t('navigation.open_menu')}
+          aria-expanded={isMenuOpened}
+          aria-controls={styles["mobile-popup"]}
         >
           =
         </Button>

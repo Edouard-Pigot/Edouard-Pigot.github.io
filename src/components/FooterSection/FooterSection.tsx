@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next';
 export default function FooterSection() {
   const { t } = useTranslation();
 
-  let year = new Date().getUTCFullYear();
+  const year = new Date().getUTCFullYear();
 
   return (
     <Section index="footer">

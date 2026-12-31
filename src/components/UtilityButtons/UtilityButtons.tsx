@@ -12,8 +12,8 @@ function UtilityButtons(props: React.HTMLAttributes<HTMLDivElement>) {
 
   const { i18n, t } = useTranslation();
 
-  let moonSVG = "M12 1A11 11 0 1 0 23 12A7.78 7.78 0 0 1 12 1Z";
-  let sunSVG = "M12 7C14.761 7 17 9.239 17 12C17 14.761 14.761 17 12 17C9.239 17 7 14.761 7 12C7 9.239 9.239 7 12 7Z M12 1V4 M12 20V23 M4 12H1 M23 12H20 M19.78 4.22L17.66 6.34 M6.34 17.66L4.22 19.78 M19.78 19.78L17.66 17.66 M6.34 6.34L4.22 4.22";
+  const moonSVG = "M12 1A11 11 0 1 0 23 12A7.78 7.78 0 0 1 12 1Z";
+  const sunSVG = "M12 7C14.761 7 17 9.239 17 12C17 14.761 14.761 17 12 17C9.239 17 7 14.761 7 12C7 9.239 9.239 7 12 7Z M12 1V4 M12 20V23 M4 12H1 M23 12H20 M19.78 4.22L17.66 6.34 M6.34 17.66L4.22 19.78 M19.78 19.78L17.66 17.66 M6.34 6.34L4.22 4.22";
 
   const [theme, setTheme] = useState(() => {
     return document.documentElement.getAttribute('data-theme') || "light";
