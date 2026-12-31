@@ -9,92 +9,96 @@
   },
   "about": {
     "section_name": "à propos",
-    "description": "Développeur multidisciplinaire passionné par la création de solutions innovantes répondant aux besoins des utilisateurs. Mon parcours académique et mes expériences professionnelles variées m’ont permis de développer une expertise solide en développement logiciel applicatif et web, et en gestion de projet. Je suis constamment en formation autodidacte pour acquérir de nouvelles compétences techniques et parfaire ma créativité sur des projets stimulants."
+    "description": "Développeur multidisciplinaire avec une solide expertise en développement applicatif, web et en gestion de projet. Passionné et autodidacte, je me forme en continu pour concevoir des solutions innovantes répondant aux besoins des utilisateurs."
   },
   "projects": {
     "section_name": "projets",
     "details_button": "Voir le projet",
     "work_in_progress": "En_cours",
-    "details" : {
+    "open_project": "Ouvrir les détails du projet",
+    "close_details": "Fermer les détails du projet",
+    "previous_media": "Image précédente",
+    "next_media": "Image suivante",
+    "details": {
       "tank_physics": {
         "title": "Tank physics",
-        "description": "Projet inspiré par les tanks du jeu Battlefield Heroes, et premier projet sur le moteur de jeu Unity. Récupèration des modèles 3D du jeu avec BFMeshRipper, modification avec Blender pour l'ajout de bones contrôlant la déformation des chenilles et import dans Unity. Sur Unity création de scripts contrôlant le déplacement via touches du clavier, manipulant des WheelColliders natifs d'Unity. Les roues déplacent les bones qui agissent comme des suspensions, déplaçant le maillage de la chenille, dont les UV de la texture sont déplacés pour simuler la rotation. Des scripts contrôlent également la rotation de la tourelle et du canon avec la souris et le tir avec un délai de rechargement. Une ébauche d'implémentation de la connection en ligne multijoueur et de la logique de drapeaux à capturer (mode conquête de Battlefield) avait également été faite."
+        "description": "Premier projet Unity inspiré de Battlefield Heroes. Modèles récupérés via BFMeshRipper et riggés sous Blender pour animer les chenilles. Déplacement via WheelColliders (suspension par bones, défilement d'UV), contrôle de la tourelle/tir à la souris et ébauche du mode Conquête multijoueur."
       },
       "modeling_3d": {
         "title": "Modélisation 3D",
-        "description": "Cours d'introduction à la modélisation sous Blender. Réalisation de modèles 3D dont un katana, avec l'utilisation d'images de référence, et d'un poulpe, utilisant les courbes de Bézier."
+        "description": "Cours d'introduction à Blender : modélisation d'un katana à partir d'images de référence et d'un poulpe utilisant les courbes de Bézier."
       },
       "tank_shooter": {
         "title": "Tank shooter",
-        "description": "Prototype de jeu sur le moteur Unity inspiré par le mini-jeu Tanks! du jeu Wii Play. Gestion complète des projectiles sans utiliser la physique d'Unity via un script contrôlant le déplacement et les ricochets. Déplacement du tank au clavier, avec calcul de la rotation du chassis en fonction de la direction, et rotation de la tourelle calculée pour qu'elle se tourne en direction du point de visée. Les chenilles laissent des traces formées par un maillage généré procéduralement."
+        "description": "Prototype Unity inspiré de Tanks! (Wii Play). Gestion maison des projectiles et ricochets sans le moteur physique natif, visée de la tourelle vers la souris, rotation du châssis selon la direction et traces de chenilles générées procéduralement."
       },
       "procedural_swords": {
         "title": "Epées procédurales",
-        "description": "Cours de scripting sur Blender en Python permettant la génération automatique d'épées grâce à des paramètres fournis par l'utilisateur : longueur et épaisseur de la lame, longueur du manche, largeur de la garde, type d'embout. Différentes combinaisons de paramètres permettent de générer des armes différentes (lances, claymores, rapières...)."
+        "description": "Script Python pour Blender générant automatiquement des armes (lances, claymores, rapières...) selon les paramètres utilisateur : lame, manche, garde et embout."
       },
       "face_detector": {
         "title": "Détecteur de faces",
-        "description": "Cours de scripting sur Blender en Python permettant le parcours d'un maillage, la détection des angles d'incidence entre chaque face et la coloration de chacune d'entre elles en fonction de la catégorie : convexe ou concave. "
+        "description": "Script Python pour Blender parcourant un maillage pour détecter les angles d'incidence et colorer chaque face selon qu'elle est convexe ou concave."
       },
       "scripted_animation": {
         "title": "Animation scriptée",
-        "description": "Cours de scripting sur Blender en Python. Modélisation d'un véhicule et scripting d'une boucle d'animation"
+        "description": "Cours de scripting Python sous Blender : modélisation d'un véhicule et création d'une boucle d'animation par script."
       },
       "blitz": {
         "title": "Blitz",
-        "description": "Inspiré par nos parties de Cabo entre deux cours pendant l'année de Licence Informatique, ce projet de fin d'année a été spécifié et réalisé en groupe de quatre étudiants. Parmi les fonctionnalités proposées on trouve la possibilité de créer un compte (avec un envoi de mail de vérification), inviter des joueurs dans sa liste d'amis et pouvoir comparer les scores de chacun sur un leaderboard, héberger et rejoindre des parties, personnaliser l'affichage des cartes, et discuter avec les autres joueurs pendant une partie."
+        "description": "Projet de fin de Licence (à 4) inspiré du jeu de cartes Cabo. Inclut création de compte (vérification mail), liste d'amis, leaderboard, salons multijoueurs, personnalisation des cartes et chat en partie."
       },
       "elevator_controller": {
         "title": "Controleur d'ascenseur",
-        "description": "Projet de cours de génie logiciel simulant un programme de gestion d'ascenseur, avec partage des informations entre une unité centrale, les étages, et l'ascenseur. Le programme s'adapte pour n'importe quel nombre d'étages que l'ascenseur doit gérer."
+        "description": "Projet de génie logiciel simulant la gestion d'un ascenseur (communication entre unité centrale, étages et cabine) adaptable à n'importe quel nombre d'étages."
       },
       "pacman": {
         "title": "Pacman",
-        "description": "Second projet de génie logiciel, inspiré du jeu Pacman mais avec une liberté créatrice totale. Pour ce projet le parti a été pris de recréer exactement le jeu Pacman originel en consultant les informations du site gamedevelopper.com (ex Gamasutra). Les IA des fantômes et les déplacements des entités sont identiques à l'original, même les bugs ! Le plateau de jeu est composé de deux grilles : la grille principale qui contient les représentations logiques des objets du jeu (fantômes, murs, points, Pacman...) et une sous grille représentant les pixels, utilisées pour le positionnement des sprites des fantômes et les déplacements de Pacman (qui peut couper les virages en tournant en diagonal dans une case de la grille principale). Enfin la carte est générée via un fichier texte éditable, permettant la création de cartes personnalisées."
+        "description": "Recréation fidèle du Pacman original (IA des fantômes et bugs d'époque inclus). Basé sur une double grille (logique et sous-grille de pixels pour les virages en diagonale) avec chargement de cartes via fichier texte."
       },
       "lumipic": {
         "title": "Lumipic",
-        "description": "Projet de cours d'interface homme-machine. Logiciel permettant de visualiser les fichiers image contenus dans les dossiers de l'ordinateur, de créer des albums et d'y déplacer ces images. L'interface reprend les éléments graphiques de l'explorateur de fichiers de Windows 10, avec un thème sombre et un thème clair."
+        "description": "Projet d'IHM permettant de parcourir des dossiers d'images, créer des albums et classer ses photos. Interface inspirée de l'explorateur Windows 10 avec thèmes clair et sombre."
       },
       "flood_simulator": {
         "title": "Simulateur d'inondation",
-        "description": "Projet proposé par l'Institut de Prévention et de Gestion des Risques pour le cours de TER (Travail en Environnement de Recherche). Travail en binôme sur l'amélioration d'un simulateur d'inondation de musées prévu pour la formation du personnel dans le cas de catastrophes hydriques. Reprenant le travail réalisé par d'anciens étudiants, nous avons refait les systèmes de simulation de fluide et de rendu pour passer de simples plans qui montent dans chaque pièce à un calcul de déplacement de l'eau dans l'espace, permettant de simuler l'eau passant par les portes, fenêtres ou escaliers. Le rendu de l'eau se fait via Marching Cubes."
+        "description": "Projet TER en binôme pour l'IPGR visant à former le personnel de musée. Refonte de la simulation vers un calcul spatial du fluide (propagation par portes, fenêtres, escaliers) et rendu par Marching Cubes."
       },
       "portfolio_v1": {
         "title": "Portfolio",
-        "description": "Création d'un site portfolio afin de regrouper et présenter mes projets en un seul endroit dans le cadre de ma recherche de stage de fin d'études pour l'année 2021."
+        "description": "Création de mon premier portfolio (2021) pour centraliser mes projets dans le cadre de ma recherche de stage de fin d'études."
       },
       "particle_emitter": {
         "title": "Emetteur de particules",
-        "description": "Projet de cours d'animation et rendu. Création d'un système de particules qui émet de la fumée. La fumée est constituée de texture animée via un atlas. Des paramètres permettent de modifier la couleur, le temps de vie et la fréquence d'émission des particules."
+        "description": "Système de particules émettant de la fumée via un atlas de textures animées, avec paramètres réglables (couleur, durée de vie et fréquence d'émission)."
       },
       "boids": {
         "title": "Boids",
-        "description": "Second projet d'animation et rendu consistant à créer une IA de banc de poisson grâce aux boids."
+        "description": "Projet d'animation et rendu implémentant une IA de banc de poissons basée sur l'algorithme des boids."
       },
       "drone_choreography": {
         "title": "Chorégraphie de drones",
-        "description": "Projet d'animation et rendu. Réalisation d'un visualisateur de chorégraphie de drones en WebGL. Un fichier de keyframes défini l'animation des drones, contrôlée par l'utilisateur via un slider. Un debug visuel permet d'afficher une grille, les axes, les trajectoires des drones, la position du drone par rapport au sol et le nom de chaque drone. Le programme permet de détecter les collisions et les vitesses trop élevées des drones, évitant les accidents en situation réelle."
+        "description": "Visualisateur WebGL piloté par un fichier de keyframes et un slider. Inclut un debug visuel (grille, axes, trajectoires, noms) et la détection des collisions et survitesses."
       },
       "shader_intro": {
         "title": "Introduction aux shaders",
-        "description": "Cours d'introduction au langage GLSL et à l'écriture de shaders sur le site shadertoy.com. Réalisation d'un fragment shader représentant un cycle jour/nuit au dessus de la mer avec lever et coucher de soleil et de lune, nuages, étoiles et vagues."
+        "description": "Fragment shader GLSL (Shadertoy) représentant un cycle jour/nuit en mer avec soleil, lune, nuages, étoiles et vagues."
       },
       "portfolio_v2": {
         "title": "Portfolio V2",
-        "description": "Mise à jour du design et du contenu de mon portfolio, et ajout de thèmes clair et sombre activés automatiquement en fonction de l'heure ou du choix de l'utilisateur."
+        "description": "Refonte du design et du contenu du portfolio, avec ajout de thèmes clair et sombre automatiques (selon l'heure) ou manuels."
       },
       "catan": {
         "title": "Catan",
-        "description": "Expérimentation pour la recréation du jeu de société Catan en 3D sur le moteur Unity. Les tuiles du plateau de jeu sont disposées aléatoirement. Une machine à états gère la boucle de jeu, avec les deux premiers tours où les joueurs construisent leurs premières colonies et récupèrent les ressources, puis la boucle principale où chaque joueur lance les dès, et fait les actions disponibles : déplacement de l'espion, vol de ressources, construction de structures (colonie ou route) et fin de tour."
+        "description": "Prototype 3D du jeu Catan sous Unity : placement aléatoire des tuiles et boucle de jeu gérée par une machine à états (pose initiale, dés, espion, vol, construction)."
       },
       "portfolio_v3": {
         "title": "Portfolio V3",
-        "description": "Mise à jour du design et du contenu de mon portfolio. Le thème de couleur est sélectionné en fonction de la préférence système ou du choix manuel de l'utilisateur. Tout les textes sont traduits via i18next. Les interfaces sont totalement responsives sur desktop et mobile, et réutilisables via des composants React. La section d'accueil affiche un modèle 3D interactif modélisé par mes soins, dont les animations sont procédurales, pour faire la démonstration de mes compétences en 3D. Le maillage des chenilles est un cylindre ThreeJS dont les vertices sont déplacées le long d'un chemin prédifini via un shader. L'optimisation est maximale, avec les médias des carroussels chargés à la volée, et la lecture des vidéos est activée uniquement lorsqu'elles sont visibles à l'écran."
+        "description": "Portfolio responsive (React, i18next, thème système/manuel). Scène 3D interactive Three.js modélisée par mes soins (chenilles animées par shader le long d'un chemin), chargement des médias à la volée et lecture vidéo optimisée."
       },
       "visit_paris": {
         "title": "Visit Paris",
-        "description": "Projet d'application web regroupant les lieux culturels et touristiques de Paris et ses alentours que j'ai personnellement visité. Le but ultime de cette application est de permettre aux touristes d'organiser leur séjour sur Paris en repérant facilement les endroits qui pourraient les intéresser. Les lieux sont affichés sur une carte Leaflet et sont catégorisés par thème (monument, musée, parc...). Des tags permettent de filtrer les lieux pour correspondre aux envies de visite de chacun (période historique, thème de visite, type de lieu, horaires d'ouverture, prix, expositions temporaires, événement...)."
+        "description": "Application web recensant mes visites à Paris et alentours sur une carte Leaflet, pour aider les touristes à organiser leur séjour. Filtrage par catégories et tags (période historique, thème, horaires, prix, expositions...)."
       }
     }
   },
@@ -119,26 +123,32 @@
       "fiducial_cloud": {
         "position": "Développeur Full-Stack",
         "company": "Fiducial Cloud",
-        "description": "Développement de fonctionnalités pour un outil open-source de gestion de projets au sein d'une infrastructure cloud. Rôle de développeur full-stack pour améliorer les capacités de planification et l'intégration de données.",
-        "tasks": "Amélioration des fonctionnalités de l'outil de gestion de projets open-source.\\ Développement et maintenance du module de planification en utilisant le langage PHP.\\ Conception de scripts pour l'extraction et le traitement des données depuis les bases de données internes."
+        "description": "Développement full-stack sur un outil open-source de gestion de projet cloud (planification et intégration de données).",
+        "tasks": "Amélioration fonctionnelle de l'outil open-source.\\ Développement et maintenance du module de planification (PHP).\\ Scripts d'extraction et de traitement de données internes."
       },
       "credit_mutuel": {
         "position": "Auxiliaire de vacances",
         "company": "Crédit Mutuel",
-        "description": "Agence Marseille la Joliette en 2016. Accueil téléphonique Méditerranée en 2018, 2019, 2020.",
-        "tasks": "Tri et déplacement des archives physiques de l'agence.\\ Accueil physique des clients.\\ Saisie informatique des bilans d'entreprises pour mise à jour des dossiers clients.\\ Recueil des informations d'identification des clients.\\ Identification des besoins des clients et orientation vers les services appropriés.\\ Résolution de problèmes courants liés aux comptes, cartes bancaires et autres produits financiers.\\ Prise de rendez-vous pour les clients nécessitant une assistance en agence."
+        "description": "Agence Marseille la Joliette (2016) et accueil téléphonique Méditerranée (2018-2020).",
+        "tasks": "Tri et déplacement d'archives physiques.\\ Accueil physique et saisie de bilans d'entreprises.\\ Identification des besoins, orientation et prise de rendez-vous.\\ Résolution de problèmes courants (comptes, cartes)."
       },
       "ipgr": {
         "position": "Développeur Unity 3D",
         "company": "Institut de Prévention et de Gestion des Risques Urbains",
-        "description": "Développement et optimisation d'un simulateur de risques urbains, spécifiquement un outil de modélisation d'inondations au sein d'un musée. Rôle de développeur Unity pour améliorer la précision des simulations physiques et les performances du moteur de rendu.",
-        "tasks": "Amélioration du système de simulation d'inondation en remplaçant les surfaces statiques par une simulation physique dynamique en C#.\\ Mise en œuvre de la technique des marching cubes pour le rendu réaliste et fluide de l'eau.\\ Optimisation des performances via une étude préliminaire et une intégration progressive du Job System et de l'ECS (Entity Component System).\\ Débogage et maintenance du code source pour assurer la stabilité du simulateur."
+        "description": "Développement et optimisation sous Unity d'un simulateur d'inondation de musée (précision physique et performances de rendu).",
+        "tasks": "Refonte en simulation physique dynamique (C#).\\ Rendu fluide de l'eau via Marching Cubes.\\ Optimisation progressive avec le Job System et l'ECS.\\ Débogage et maintenance du simulateur."
       },
       "dassault_systemes": {
         "position": "Ingénieur logiciel",
         "company": "Dassault Systèmes",
-        "description": "Développement et maintenance de composants d'interface utilisateur destinés aux équipes techniques internes, visant à harmoniser et optimiser les outils de développement.",
-        "tasks": "Conception, spécification et développement de nouvelles méthodes d'interaction dédiées aux interfaces en réalité virtuelle.\\ Conception et implémentation de composants d'interface utilisateur en s'appuyant sur les spécifications recueillies auprès des clients et des équipes UX.\\ Maintenance corrective et évolutive des composants existants pour assurer la fiabilité et la performance des outils.\\ Rédaction de la documentation technique pour faciliter l'intégration et l'utilisation des composants par les autres équipes de développement.\\ Participation active aux rituels de la méthodologie Agile Scrum pour organiser le cycle de développement et livrer des fonctionnalités de manière itérative."
+        "description": "Développement et maintenance de composants UI internes pour harmoniser et optimiser les outils des équipes techniques.",
+        "tasks": "Conception de nouvelles méthodes d'interaction en réalité virtuelle.\\ Développement de composants UI selon les specs clients et UX.\\ Maintenance corrective/évolutive et rédaction de documentation technique.\\ Participation active aux rituels Agile Scrum."
+      },
+      "eviden": {
+        "position": "Ingénieur logiciel",
+        "company": "Eviden",
+        "description": "",
+        "tasks": ""
       }
     }
   },
@@ -155,25 +165,25 @@
         "name": "DUT informatique",
         "school": "IUT d'Aix-en-Provence",
         "description": "Option programmation Android",
-        "tasks": "Algorithmique & Programmation : Langages C, Java, C++\\Développement Web : Architecture Client/Serveur (HTML5, CSS3, JavaScript, PHP)\\Bases de données : Conception (Merise/UML) et exploitation (SQL)\\Génie Logiciel : Modélisation objet et méthodologies de conception\\Systèmes & Réseaux : Administration Linux/Unix, services réseaux et sécurité\\Programmation Mobile : Développement d'applications Android\\Mathématiques discrètes : Logique, ensembles et théorie des graphes\\Algèbre & Analyse : Algèbre linéaire et calculs matriciels\\Probabilités & Statistiques : Analyse de données et modélisation\\Recherche Opérationnelle : Optimisation et aide à la décision\\Gestion de projet : Méthodes agiles, planification et suivi\\Économie & Droit : Droit de l'informatique, fonctionnement des organisations\\Anglais Technique : Communication professionnelle et documentation\\Expression-Communication : Rédaction technique et techniques de présentation"
+        "tasks": "Algo & Prog (C, Java, C++).\\ Web Client/Serveur (HTML5, CSS3, JS, PHP).\\ BDD (Merise/UML, SQL) & Génie logiciel.\\ Systèmes/Réseaux (Linux/Unix, sécurité) & Mobile (Android).\\ Maths discrètes, Algèbre, Stats & Recherche Opérationnelle.\\ Gestion de projet (Agile), Droit, Anglais & Communication."
       },
       "licence": {
         "name": "Licence informatique",
         "school": "Faculté des Sciences Marseille Luminy",
         "description": "Options IHM et modélisation 3D",
-        "tasks": "Programmation Orientée Objet Avancée : Approfondissement Java et Design Patterns.\\Architecture des Systèmes : Fonctionnement interne des processeurs et gestion mémoire.\\Systèmes d'Exploitation : Programmation système en C (processus, signaux, pipes).\\Réseaux : Protocoles de communication et couches TCP/IP.\\Génie Logiciel : Cycle de vie du logiciel, tests et validation.\\Algorithmique & Complexité : Étude de l'efficacité des algorithmes.\\Calculabilité & Logique : Automates, grammaires et limites du calcul.\\Bases de Données : Modèle relationnel, normalisation et transactions.\\Mathématiques pour l'Informatique : Algèbre linéaire, probabilités et analyse numérique."
+        "tasks": "POO avancée & Design Patterns (Java).\\ Architecture système & OS en C (processus, signaux, pipes).\\ Réseaux (TCP/IP) & Génie logiciel (tests, validation).\\ Algo/Complexité, Calculabilité & Logique.\\ BDD (relationnel, transactions) & Maths pour l'informatique."
       },
       "master": {
         "name": "Master informatique",
         "school": "Faculté des Sciences Marseille Luminy",
         "description": "Parcours Géométrie et Informatique Graphique",
-        "tasks": "Rendu Temps Réel : Pipeline graphique, Shaders (GLSL) et API graphiques (OpenGL/Vulkan).\\Animation 3D : Systèmes de particules, cinématique directe/inverse et moteurs de jeu.\\Modélisation Géométrique : Courbes de Bézier, Splines et surfaces de subdivision.\\Traitement de Maillages : Topologie, lissage, compression et reconstruction de surfaces 3D.\\Géométrie Algorithmique : Triangulations de Delaunay, diagrammes de Voronoi et structures de données spatiales.\\Traitement Numérique d'Images : Filtrage, segmentation et analyse fréquentielle.\\Vision par Ordinateur : Reconnaissance de formes.\\Apprentissage Automatique (Machine Learning) : Introduction aux réseaux de neurones appliqués à l'image."
+        "tasks": "Rendu temps réel (GLSL, OpenGL/Vulkan).\\ Animation 3D (particules, cinématique, moteurs de jeu).\\ Modélisation géométrique (Bézier, Splines) & traitement de maillages.\\ Géométrie algorithmique (Delaunay, Voronoi).\\ Traitement d'images, vision par ordinateur & Machine Learning."
       },
       "42": {
         "name": "Piscine 42",
         "school": "42 Paris",
-        "description": "Parcours intensif de 4 semaines en immersion totale dans le langage C et les concepts fondamentaux de la programmation. Le programme met l'accent sur la résolution de problèmes, la collaboration et l'apprentissage par projets, avec un environnement d'apprentissage basé sur la pratique et l'expérimentation.",
-        "tasks": "Apprentissage du langage C : Syntaxe, structures de contrôle, fonctions et gestion de la mémoire.\\Développement de projets pratiques : Création de programmes variés pour renforcer les compétences en programmation.\\Résolution de problèmes : Défis quotidiens pour améliorer la logique et l'algorithmique.\\Collaboration et travail en équipe : Partage de connaissances et assistance entre pairs.\\Apprentissage autonome : Recherche et auto-formation sur des sujets avancés en programmation.\\Gestion de projet : Planification, organisation et exécution de projets dans un environnement collaboratif."
+        "description": "Immersion intensive de 4 semaines en langage C et fondamentaux, axée sur la pratique, l'expérimentation et la collaboration.",
+        "tasks": "Langage C (syntaxe, fonctions, gestion mémoire).\\ Projets pratiques et défis algorithmiques quotidiens.\\ Apprentissage autonome et peer-learning.\\ Planification et organisation en équipe."
       }
     }
   },
@@ -195,6 +205,10 @@
   },
   "footer": {
     "copyright": ", Edouard PIGOT, Tous droits réservés"
+  },
+  "navigation": {
+    "open_menu": "Ouvrir le menu",
+    "close_menu": "Fermer le menu"
   },
   "theme": {
     "toggle_aria_dark": "Passer au thème sombre",

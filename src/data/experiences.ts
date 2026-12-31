@@ -55,9 +55,19 @@ export const experiences: Experience[] = [
     companyName: "experiences.details.dassault_systemes.company",
     contractType: "permanent",
     location: "Vélizy-Villacoublay",
-    periods: {start:{month: 4, year: 2021}, end:{month: 10, year: 2025}},
+    periods: {start:{month: 4, year: 2021}, end:{month: 8, year: 2026}},
     description: "experiences.details.dassault_systemes.description",
     tasks: "experiences.details.dassault_systemes.tasks",
     techStack: ["C++", "JavaScript", "TypeScript", "JSON Schema", "HTML", "CSS", "SASS", "Agile Scrum", "Jira"]
+  },
+  {
+    positionName: "experiences.details.eviden.position",
+    companyName: "experiences.details.eviden.company",
+    contractType: "permanent",
+    location: "Aix-en-Provence",
+    periods: {start:{month: 9, year: 2026}, end:{month: 1, year: -1}},
+    description: "experiences.details.eviden.description",
+    tasks: "experiences.details.eviden.tasks",
+    techStack: ["C++", "TypeScript", "Angular", "NestJS", "CSS", "SASS", "Agile Scrum", "Git"]
   }
 ];
