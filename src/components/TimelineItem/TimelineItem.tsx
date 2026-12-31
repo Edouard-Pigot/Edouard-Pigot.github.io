@@ -46,7 +46,7 @@ function TimelineItem({ timelineDates, dateFormat, location, title, subtitle, su
         const startStr = dateFormat === "MM/YYYY" ? `${t(`dates.months.${date.start.month}`)} ${date.start.year}` : `${date.start.year}`;
         dateStr = `${startStr} - ${t("experiences.current_position")}`;
       }
-      if(dateFormat === "MM/YYYY") {
+      else if(dateFormat === "MM/YYYY") {
         if (date.start.year === date.end.year) {
           if(date.start.month === date.end.month) 
             dateStr = `${t(`dates.months.${date.start.month}`)} ${date.start.year}`;
