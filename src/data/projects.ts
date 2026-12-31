@@ -239,6 +239,11 @@ export const projects: Project[] = [
     dates: {start:{month: 11, year: 2025}, end:{month: -1, year: -1}},
     description: "projects.details.visit_paris.description",
     techStack: ["React", "TypeScript", "Vite", "SASS", "PostGreSQL", "ExpressJS", "NodeJS"],
-    media: [{ url: getMediaUrl(20, 1, 'webp'), type: 'image' }]
+    media: [
+      { url: getMediaUrl(20, 1, 'webp'), type: 'image' },
+      { url: getMediaUrl(20, 2, 'webp'), type: 'image' },
+      { url: getMediaUrl(20, 3, 'webp'), type: 'image' },
+      { url: getMediaUrl(20, 4, 'webp'), type: 'image' }
+    ]
   }
 ];
