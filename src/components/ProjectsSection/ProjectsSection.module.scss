@@ -108,21 +108,9 @@
 }
 
 .project-dialog-close {
-  display: grid;
   flex: 0 0 auto;
-  place-items: center;
   width: 3rem;
   height: 3rem;
-  border: 1px solid var(--decorator-color);
-  color: var(--main-text-color);
-  background: transparent;
-  cursor: pointer;
-
-  &:hover,
-  &:focus-visible {
-    border-color: var(--highlight-color);
-    color: var(--highlight-color);
-  }
 
   svg {
     width: 1.5rem;

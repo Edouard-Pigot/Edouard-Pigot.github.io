@@ -59,7 +59,7 @@ function ProjectDetails({ project, onClose }: { project: Project; onClose: () =>
               <h4 id={titleId}>{t(project.title)}</h4>
               <p className={styles['project-dialog-date']}>{date}</p>
             </div>
-            <button
+            <Button
               className={styles['project-dialog-close']}
               type="button"
               aria-label={t('projects.close_details')}
@@ -69,7 +69,7 @@ function ProjectDetails({ project, onClose }: { project: Project; onClose: () =>
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M5 5l14 14M19 5L5 19" />
               </svg>
-            </button>
+            </Button>
           </div>
           <p className={styles['project-dialog-description']}>{t(project.description)}</p>
           {project.techStack.length > 0 && <TechStack techStack={project.techStack} />}
