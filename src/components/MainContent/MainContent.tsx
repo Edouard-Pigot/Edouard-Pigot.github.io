@@ -2,7 +2,6 @@ import styles from './MainContent.module.scss';
 
 import HeroSection from '@components/HeroSection/HeroSection';
 import Section from '@components/Section/Section';
-import AboutSection from '@/components/AboutSection/AboutSection';
 import ProjectsSection from '@components/ProjectsSection/ProjectsSection';
 import SkillsSection from '@components/SkillsSection/SkillsSection';
 import ExperienceSection from '../ExperienceSection/ExperienceSection';
@@ -18,7 +17,6 @@ function MainContent() {
   const { t } = useTranslation();
 
   const sections = [
-    { index: 'about', title: t("about.section_name"), content: <AboutSection /> },
     { index: 'projects', title: t("projects.section_name"), content: <ProjectsSection /> },
     { index: 'skills', title: t("skills.section_name"), content: <SkillsSection /> },
     { index: 'experience', title: t("experiences.section_name"), content: <ExperienceSection /> },

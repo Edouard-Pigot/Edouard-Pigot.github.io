@@ -7,10 +7,6 @@
     "section_name": "home",
     "subtitle": "Web Full-stack, C++ and 3D developer"
   },
-  "about": {
-    "section_name": "about",
-    "description": "Multidisciplinary developer with solid expertise in application, web, and project management. Self-driven and passionate, continuously learning to build innovative user-focused solutions."
-  },
   "projects": {
     "section_name": "projects",
     "details_button": "View project",
@@ -178,6 +174,12 @@
         "school": "Marseille Luminy Faculty of Science",
         "description": "Geometry and Computer Graphics Track",
         "tasks": "Real-Time Rendering (GLSL, OpenGL/Vulkan).\\ 3D Animation (particles, kinematics, game engines).\\ Geometric Modeling (Bézier, Splines) & mesh processing.\\ Computational Geometry (Delaunay, Voronoi).\\ Image Processing, Computer Vision & Machine Learning."
+      },
+      "42_core": {
+        "name": "Common Core 42",
+        "school": "42 Paris",
+        "description": "Programming and project-based track in the 42 curriculum, integrating C and Python, currently in progress.",
+        "tasks": "C and Python programming projects.\\ Algorithms and problem-solving.\\ Memory management and systems programming.\\ Self-directed learning and collaboration."
       },
       "42": {
         "name": "42 Piscine",

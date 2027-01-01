@@ -22,7 +22,6 @@ function NavBar() {
 
   const navItems = [
     { id: 'home', label: t('home.section_name') },
-    { id: 'about', label: t('about.section_name') },
     { id: 'projects', label: t('projects.section_name') },
     { id: 'skills', label: t('skills.section_name') },
     { id: 'experience', label: t('experiences.section_name') },

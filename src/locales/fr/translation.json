@@ -7,10 +7,6 @@
     "section_name": "accueil",
     "subtitle": "Développeur web full-stack, C++ et 3D"
   },
-  "about": {
-    "section_name": "à propos",
-    "description": "Développeur multidisciplinaire avec une solide expertise en développement applicatif, web et en gestion de projet. Passionné et autodidacte, je me forme en continu pour concevoir des solutions innovantes répondant aux besoins des utilisateurs."
-  },
   "projects": {
     "section_name": "projets",
     "details_button": "Voir le projet",
@@ -178,6 +174,12 @@
         "school": "Faculté des Sciences Marseille Luminy",
         "description": "Parcours Géométrie et Informatique Graphique",
         "tasks": "Rendu temps réel (GLSL, OpenGL/Vulkan).\\ Animation 3D (particules, cinématique, moteurs de jeu).\\ Modélisation géométrique (Bézier, Splines) & traitement de maillages.\\ Géométrie algorithmique (Delaunay, Voronoi).\\ Traitement d'images, vision par ordinateur & Machine Learning."
+      },
+      "42_core": {
+        "name": "Common Core 42",
+        "school": "42 Paris",
+        "description": "Parcours de programmation et de projets pratiques du cursus 42, intégrant le C et Python, actuellement en cours.",
+        "tasks": "Projets de programmation en C et Python.\\ Algorithmique et résolution de problèmes.\\ Gestion mémoire et programmation système.\\ Apprentissage autonome et collaboration."
       },
       "42": {
         "name": "Piscine 42",
