@@ -42,7 +42,9 @@ function TimelineItem({ timelineDates, dateFormat, location, title, subtitle, su
     if (typeof date === 'number') {
       dateStr = date.toString();
     } else {
-      if(date.end.year === -1) {
+      if(date.start.year === -1 && date.end.year === -1) {
+        dateStr = t("experiences.current_position");
+      } else if(date.end.year === -1) {
         const startStr = dateFormat === "MM/YYYY" ? `${t(`dates.months.${date.start.month}`)} ${date.start.year}` : `${date.start.year}`;
         dateStr = `${startStr} - ${t("experiences.current_position")}`;
       }

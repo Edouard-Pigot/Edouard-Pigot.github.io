@@ -20,6 +20,7 @@ function EducationSection() {
           subtitle={t(school.schoolName)}
           description={t(school.description)}
           list={school.tasks ? t(school.tasks).split('\\') : undefined}
+          techStack={school.techStack}
           />
       ))}
     </div>
