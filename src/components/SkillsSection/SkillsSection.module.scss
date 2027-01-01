@@ -1,56 +1,29 @@
 .skillsGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  grid-template-rows: auto 1fr;
-  padding: 0 3rem 5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  padding: 0 3rem 5rem;
 
   .skillColumn {
     display: grid;
-    grid-template-rows: subgrid;
-    grid-row: span 2;
-    padding-inline: 2rem;
-    padding-bottom: 3rem;
+    grid-template-columns: minmax(11rem, 1fr) 3fr;
+    align-items: start;
+    column-gap: 2rem;
+    padding: 1rem 2rem;
 
     .groupTitle {
-      margin-bottom: 2rem;
-      font-size: 2rem;
+      margin: 0.6rem 0 0;
+      font-size: 1.6rem;
       font-family: var(--font-kode);
       text-transform: uppercase;
     }
 
     .skillList {
-      list-style: none;
-      padding: 0;
+      min-width: 0;
       margin: 0;
-      display: flex;
-      flex-direction: column;
+      padding: 0;
 
-      .skillItem {
-        position: relative;
-        padding: 0.9rem 1.5rem 0.6rem 1.5rem;
-        font-size: 1.1rem;
-        z-index: 1;
-        border-left: 1px solid var(--decorator-color);
-        transition: border-left-color .2s ease;
-        display: inline-flex;
-        align-items: center;
-
-        &::before {
-          content: "";
-          position: absolute;
-          left: -1px;
-          width: 1px;
-          height: 0;
-          transition: height .2s ease;
-          background-color: var(--highlight-color);
-          margin-top: -2px; //idk why it doesn't align with the border...
-        }
-
-        &:hover {
-          &::before {
-            height: 100%;
-          }
-        }        
+      li {
+        padding-block: 10px;
       }
     }
   }
@@ -59,6 +32,7 @@
 @media (min-width: 1600px) {
   .skillsGrid {
     max-width: 80%;
+    margin-inline: auto;
 
     .skillColumn {
       padding-inline: 3rem;
@@ -72,6 +46,22 @@
 
     .skillColumn {
       padding-inline: 4rem;
+    }
+  }
+}
+
+@media (max-width: 850px) {
+  .skillsGrid {
+    padding-inline: 1rem;
+
+    .skillColumn {
+      grid-template-columns: 1fr;
+      padding-inline: 1rem;
+
+      .groupTitle {
+        margin: 0 0 0.5rem;
+        font-size: 1.1rem;
+      }
     }
   }
 }

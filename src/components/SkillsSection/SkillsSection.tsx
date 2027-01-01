@@ -5,6 +5,7 @@ import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
 
 import { skills } from '@data/skills';
+import TechStack from '../TechStack/TechStack';
 
 import styles from './SkillsSection.module.scss';
 
@@ -23,12 +24,12 @@ function SkillsSection() {
       }
     });
 
-    const columns = sectionRef.current?.querySelectorAll(`div.${styles.skillColumn}`);
-    if (!columns || columns.length === 0) return;
+    const rows = sectionRef.current?.querySelectorAll(`div.${styles.skillColumn}`);
+    if (!rows || rows.length === 0) return;
 
-    columns.forEach((column) => {
-      const title = column.querySelector('h4');
-      const items = column.querySelectorAll('li');
+    rows.forEach((row) => {
+      const title = row.querySelector('h4');
+      const items = row.querySelectorAll('li');
       
       if (title) {
         tl.from(title, {
@@ -53,20 +54,14 @@ function SkillsSection() {
 
   return (
     <div className={styles.skillsGrid} ref={sectionRef}>
-      {skills.map((column) => {
+      {skills.map((skillGroup) => {
         return (
-          <div key={column.category} className={styles.skillColumn}>
-            <h4 className={styles.groupTitle}>{t(column.category)}</h4>
-            <ul className={styles.skillList}>
-              {column.skills.map((skill) => (
-                <li 
-                  key={skill}
-                  className={`${styles.skillItem}`}
-                >
-                  {skill}
-                </li>
-              ))}
-            </ul>
+          <div key={skillGroup.category} className={styles.skillColumn}>
+            <h4 className={styles.groupTitle}>{t(skillGroup.category)}</h4>
+            <TechStack
+              techStack={skillGroup.skills}
+              className={styles.skillList}
+            />
           </div>
         );
       })}
